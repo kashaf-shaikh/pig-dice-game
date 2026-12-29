@@ -1,6 +1,8 @@
 # Pig Dice Game
 
-**[🌐 View Live Demo](https://pig-dice-game-6dck.netlify.app/)**
+**[🌐 View Live Demo](https://kashaf-shaikh.github.io/pig-dice-game/)**
+
+> **Note:** If Chrome shows a **"Dangerous site"** warning, you can click **"Details" → "Visit this unsafe site"** to view my project. This is a **frontend practice project**, not an official Amazon website.
 
 A simple two-player dice game built using HTML, CSS, and JavaScript.
 
